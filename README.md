@@ -133,3 +133,81 @@
 </div>
 
 -->
+
+
+
+
+# EchoDesk AI (`echodesk-ai`)
+> An embeddable AI support chat widget frontend built with Next.js, React, and TypeScript.
+EchoDesk AI provides a sleek, modern, and lightweight chat widget that can be easily embedded into web applications to deliver real-time AI-powered customer support and assistance.
+---
+## 🚀 Features
+## ✅ Features
+- 💬 **Embeddable Chat Widget**: Floating launcher button with smooth toggle animations.
+- 🎨 **Modern Design & CSS Customization**: Styled with CSS variables for seamless theme matching.
+- 📱 **Responsive Layout**: Designed for mobile and desktop viewports.
+- ⚡ **Next.js & TypeScript**: Built on modern React patterns with full type safety.
+### Day 1 – Core UI Skeleton
+- 💬 **Embeddable Chat Widget**: Floating launcher button with toggle state.
+- 🗨️ **Message Bubbles**: Distinct styles for user and assistant messages.
+- ⌨️ **Interactive Input**: Textarea with Enter-key and button submission.
+- 🗂️ **Modular CSS Design System**: CSS custom properties (variables) for easy theming.
+- 📦 **Local State & Mock Data**: React state with seeded conversation demo.
+### Day 2 – Styling & UX Polish
+- 🌗 **Light / Dark Theme**: Context-based theme provider with system-preference detection and `localStorage` persistence.
+- 🌙 **Theme Toggle Button**: Sun/moon icon in the widget header — switches themes instantly.
+- 💡 **Dark Mode CSS Variables**: Full dark palette via `[data-theme="dark"]` attribute — no JS cascade needed.
+- ✍️ **Typing Indicator**: Animated three-dot bounce indicator shown while the assistant is "responding".
+- 🤖 **Mock Assistant Responses**: Simulated 1.8 s reply delay with random replies after each user message.
+- 📜 **Auto-Scroll to Bottom**: Smooth `scrollIntoView` whenever a new message arrives or typing starts.
+- 🎞️ **Fade-In Message Animation**: New bubbles animate up from slightly below with an opacity fade.
+- 📱 **Mobile Full-Screen Layout**: Widget goes full-viewport on screens ≤ 480 px.
+- 👆 **Mobile Tap Targets**: Larger textarea font and send button on small screens.
+- ➖ **Minimize / Close Buttons**: Separate header actions to collapse or close the widget.
+- 🎬 **Slide-In / Slide-Out Animation**: Widget appears/disappears with a spring-scale + fade transition.
+- 🔴 **Unread Message Badge**: Red counter badge on the launcher increments when a reply arrives while the widget is closed.
+- 🧹 **Badge Auto-Clear**: Badge resets to zero as soon as the widget is reopened.
+- 🏷️ **Avatar & Branding Slot**: Header shows a logo avatar, brand name, and live "Online" status indicator.
+- 🖱️ **Hover States**: Scale + colour transitions on send button, theme toggle, and launcher icon.
+- ⌨️ **Focus-Visible Outlines**: All interactive elements expose clear keyboard-navigation focus rings.
+---
+## 🛠️ Getting Started
+This project is licensed under the [MIT License](LICENSE).
+
+
+# EchoDesk AI (`echodesk-ai`)
+> An embeddable AI support chat widget frontend built with Next.js, React, and TypeScript.
+EchoDesk AI provides a sleek, modern, and lightweight chat widget that can be easily embedded into web applications to deliver real-time AI-powered customer support and assistance.
+---
+## 🚀 Features
+## ✅ Features
+- 💬 **Embeddable Chat Widget**: Floating launcher button with smooth toggle animations.
+- 🎨 **Modern Design & CSS Customization**: Styled with CSS variables for seamless theme matching.
+- 📱 **Responsive Layout**: Designed for mobile and desktop viewports.
+- ⚡ **Next.js & TypeScript**: Built on modern React patterns with full type safety.
+### Day 1 – Core UI Skeleton
+- 💬 **Embeddable Chat Widget**: Floating launcher button with toggle state.
+- 🗨️ **Message Bubbles**: Distinct styles for user and assistant messages.
+- ⌨️ **Interactive Input**: Textarea with Enter-key and button submission.
+- 🗂️ **Modular CSS Design System**: CSS custom properties (variables) for easy theming.
+- 📦 **Local State & Mock Data**: React state with seeded conversation demo.
+### Day 2 – Styling & UX Polish
+- 🌗 **Light / Dark Theme**: Context-based theme provider with system-preference detection and `localStorage` persistence.
+- 🌙 **Theme Toggle Button**: Sun/moon icon in the widget header — switches themes instantly.
+- 💡 **Dark Mode CSS Variables**: Full dark palette via `[data-theme="dark"]` attribute — no JS cascade needed.
+- ✍️ **Typing Indicator**: Animated three-dot bounce indicator shown while the assistant is "responding".
+- 🤖 **Mock Assistant Responses**: Simulated 1.8 s reply delay with random replies after each user message.
+- 📜 **Auto-Scroll to Bottom**: Smooth `scrollIntoView` whenever a new message arrives or typing starts.
+- 🎞️ **Fade-In Message Animation**: New bubbles animate up from slightly below with an opacity fade.
+- 📱 **Mobile Full-Screen Layout**: Widget goes full-viewport on screens ≤ 480 px.
+- 👆 **Mobile Tap Targets**: Larger textarea font and send button on small screens.
+- ➖ **Minimize / Close Buttons**: Separate header actions to collapse or close the widget.
+- 🎬 **Slide-In / Slide-Out Animation**: Widget appears/disappears with a spring-scale + fade transition.
+- 🔴 **Unread Message Badge**: Red counter badge on the launcher increments when a reply arrives while the widget is closed.
+- 🧹 **Badge Auto-Clear**: Badge resets to zero as soon as the widget is reopened.
+- 🏷️ **Avatar & Branding Slot**: Header shows a logo avatar, brand name, and live "Online" status indicator.
+- 🖱️ **Hover States**: Scale + colour transitions on send button, theme toggle, and launcher icon.
+- ⌨️ **Focus-Visible Outlines**: All interactive elements expose clear keyboard-navigation focus rings.
+---
+## 🛠️ Getting Started
+This project is licensed under the [MIT License](LICENSE).
